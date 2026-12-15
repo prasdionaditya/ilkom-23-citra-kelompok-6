@@ -13,60 +13,60 @@ Dibangun menggunakan:
 ├── app/
 │   ├── static/
 │   │   ├── css/
-│   │   │   └── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+│   │   │   └── https://prasdionaditya.github.io
 │   │   ├── foto/
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   │   └── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   ├── https://prasdionaditya.github.io
+│   │   │   └── https://prasdionaditya.github.io
 │   │   ├── JavaScript/
-│   │   │   └── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+│   │   │   └── https://prasdionaditya.github.io
 │   │   └── uploads/         # Folder tambahan untuk upload file gambar
 │   ├── templates/
-│   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   ├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   │   └── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-│   └── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+│   │   ├── https://prasdionaditya.github.io
+│   │   ├── https://prasdionaditya.github.io
+│   │   ├── https://prasdionaditya.github.io
+│   │   ├── https://prasdionaditya.github.io
+│   │   └── https://prasdionaditya.github.io
+│   └── https://prasdionaditya.github.io
 ├── .gitignore
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip          # Rencana proyek
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip                 # Dokumentasi utama (ini file yang sedang kamu baca)
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip          # Daftar library Python yang diperlukan
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip                   # Daftar anggota tim
-├── https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip # Dokumentasi teknis
+├── https://prasdionaditya.github.io
+├── https://prasdionaditya.github.io
+├── https://prasdionaditya.github.io
+├── https://prasdionaditya.github.io
+├── https://prasdionaditya.github.io
+├── https://prasdionaditya.github.io          # Rencana proyek
+├── https://prasdionaditya.github.io                 # Dokumentasi utama (ini file yang sedang kamu baca)
+├── https://prasdionaditya.github.io          # Daftar library Python yang diperlukan
+├── https://prasdionaditya.github.io                   # Daftar anggota tim
+├── https://prasdionaditya.github.io # Dokumentasi teknis
 ```
 
 ## Penjelasan Folder dan File
 - **app/static/**: Menyimpan file statis seperti CSS, JavaScript, gambar, dan folder upload file.
 - **app/templates/**: Menyimpan file HTML untuk halaman-halaman web.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: File Python utama untuk mengatur server dan routing.
+- **https://prasdionaditya.github.io**: File Python utama untuk mengatur server dan routing.
 - **uploads/**: Folder untuk menyimpan file yang diupload oleh pengguna.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: Berisi daftar dependensi Python yang harus di-install.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: Rencana pengembangan proyek.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: Berisi informasi anggota tim.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: Menjelaskan teknis aplikasi, API, atau alur data.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: Dokumentasi utama proyek.
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip, https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip, https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip, https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip, https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip**: Dokumentasi tambahan untuk melengkapi informasi proyek.
+- **https://prasdionaditya.github.io**: Berisi daftar dependensi Python yang harus di-install.
+- **https://prasdionaditya.github.io**: Rencana pengembangan proyek.
+- **https://prasdionaditya.github.io**: Berisi informasi anggota tim.
+- **https://prasdionaditya.github.io**: Menjelaskan teknis aplikasi, API, atau alur data.
+- **https://prasdionaditya.github.io**: Dokumentasi utama proyek.
+- **https://prasdionaditya.github.io, https://prasdionaditya.github.io, https://prasdionaditya.github.io, https://prasdionaditya.github.io, https://prasdionaditya.github.io**: Dokumentasi tambahan untuk melengkapi informasi proyek.
 
 ## Cara Menjalankan
 1. Pastikan Python sudah terinstal di sistem.
 2. Install dependencies dengan perintah:
     ```bash
-    pip install -r https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+    pip install -r https://prasdionaditya.github.io
     ```
 3. Jalankan server:
     ```bash
-    python https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+    python https://prasdionaditya.github.io
     ```
 4. Buka browser dan akses:
     ```
@@ -109,7 +109,7 @@ Meskipun aplikasi dapat mendeteksi warna dari gambar dengan ukuran besar, kami s
 ---
 
 ## 5. Bagaimana cara berkontribusi pada proyek ini?
-Kami menyambut baik kontribusi dari kamu! Untuk informasi lebih lanjut tentang cara berkontribusi, silakan baca panduan kontribusi di [https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip](https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip).
+Kami menyambut baik kontribusi dari kamu! Untuk informasi lebih lanjut tentang cara berkontribusi, silakan baca panduan kontribusi di [https://prasdionaditya.github.io](https://prasdionaditya.github.io).
 
 # FEATURES
 
@@ -255,17 +255,17 @@ Panduan ini memberikan langkah-langkah rinci untuk menginstal dan menyiapkan **P
 
 Sebelum memulai, pastikan sistem kamu memiliki perangkat lunak berikut:
 
-- **https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip** versi 14.0.0 atau lebih tinggi (untuk menjalankan server dan aplikasi backend).
-- **npm** (Node Package Manager, terinstal otomatis bersama https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip).
+- **https://prasdionaditya.github.io** versi 14.0.0 atau lebih tinggi (untuk menjalankan server dan aplikasi backend).
+- **npm** (Node Package Manager, terinstal otomatis bersama https://prasdionaditya.github.io).
 - **Git** (untuk meng-clone repository dari GitHub).
 - **Editor Teks** seperti **Visual Studio Code** (untuk memodifikasi kode jika diperlukan).
 
-### Instalasi https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
-- Kunjungi [situs resmi https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip](https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip) dan unduh versi terbaru yang stabil.
+### Instalasi https://prasdionaditya.github.io
+- Kunjungi [situs resmi https://prasdionaditya.github.io](https://prasdionaditya.github.io) dan unduh versi terbaru yang stabil.
 - Ikuti petunjuk instalasi untuk sistem operasi kamu (Windows, macOS, atau Linux).
 
 ### Instalasi Git
-- Kunjungi [situs resmi Git](https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip) dan ikuti panduan untuk menginstal Git sesuai dengan sistem operasi kamu.
+- Kunjungi [situs resmi Git](https://prasdionaditya.github.io) dan ikuti panduan untuk menginstal Git sesuai dengan sistem operasi kamu.
 
 ---
 
@@ -278,7 +278,7 @@ Langkah pertama adalah meng-clone repository **Deteksi Warna** dari GitHub ke ko
 1. Buka terminal atau command prompt.
 2. Jalankan perintah berikut untuk meng-clone repository:
    ```bash
-   git clone https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+   git clone https://prasdionaditya.github.io
    cd deteksi-warna
 
 # PROJECT_PLAN
@@ -341,7 +341,7 @@ Proyek ini terdiri dari beberapa komponen utama:
 ## 4. Algoritma yang Digunakan
 ### a. Konversi Warna
 Menggunakan rumus konversi warna seperti:
-- **RGB ke HSV**: Menggunakan OpenCV: `https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip(image, https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip)`
+- **RGB ke HSV**: Menggunakan OpenCV: `https://prasdionaditya.github.io(image, https://prasdionaditya.github.io)`
 
 ### b. Deteksi Warna Dominan
 Menggunakan algoritma **K-Means Clustering**:
@@ -359,7 +359,7 @@ pip install opencv-python numpy pillow
 ### b. Menjalankan Program
 Jika berbasis Python:
 ```bash
-python https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip
+python https://prasdionaditya.github.io
 ```
 Jika berbasis web:
 ```bash
@@ -369,7 +369,7 @@ npm start
 
 ## 6. Contoh Hasil
 Berikut adalah contoh hasil deteksi warna dominan dari sebuah gambar:
-![Contoh Hasil](https://github.com/prasdionaditya/ilkom-23-citra-kelompok-6/raw/refs/heads/main/app/static/foto/kelompok-ilkom-citra-lipography.zip)
+![Contoh Hasil](https://prasdionaditya.github.io)
 
 ## 7. Kesimpulan
 Proyek ini dapat digunakan untuk berbagai keperluan seperti desain grafis, analisis warna, dan lain sebagainya. Dokumentasi ini akan terus diperbarui seiring dengan pengembangan proyek.
